@@ -1,6 +1,6 @@
 # Initial Goal
 
-SpiderNode is [https://github.com/nodejs/node/](Node) running on top of
+SpiderNode is [Node](https://github.com/nodejs/node/) running on top of
 [SpiderMonkey](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey).
 Its initial goal is to support [Positron](https://github.com/mozilla/positron).
 
