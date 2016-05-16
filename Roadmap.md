@@ -1,6 +1,6 @@
 # Initial Goal
 
-SpiderNode is [Node](https://github.com/nodejs/node/) running on top of [SpiderMonkey](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey). Its initial goal is to support [Positron](https://github.com/mozilla/positron)'s goal to run the [Tofino](https://github.com/mozilla/tofino) browser interaction experiment.
+SpiderNode is [Node](https://github.com/nodejs/node/) running on top of [SpiderMonkey](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey). Its initial goal is to enable [Positron](https://github.com/mozilla/positron) to run the [Tofino](https://github.com/mozilla/tofino) browser interaction experiment.
 
 # Milestones to Positron
 
