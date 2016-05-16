@@ -28,6 +28,11 @@ to replace V8 with SpiderMonkey.
 This requires creating a custom build of Electron that uses SpiderNode
 and creating a branch of Tofino that uses that custom build of Electron.
 
+It might only be feasible to get the main process working with SpiderNode
+for this milestone, since the renderer process might be closely coupled
+to V8.  But getting the main process working is still useful, as it'll
+expose compatibility issues with SpiderShim.
+
 ## M4: Run Tofino in Positron
 
 Run the Tofino app in a version of Positron that uses SpiderNode
