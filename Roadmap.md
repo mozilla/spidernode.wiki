@@ -14,8 +14,6 @@ This entails writing a simple program that evaluates a script using the V8 API a
 
 Implement or stub all of the V8 methods that Node references in order to successfully link Node against SpiderShim.
 
-This is a prerequisite for anything else we do, since we can't test SpiderShim against Node test suites nor use it to run Node programs like Electron if we can't link the Node executable.
-
 ## M3: Run Tofino in Electron on SpiderNode **(NEEDS INVESTIGATION)**
 
 Run Tofino's main process in a version of Electron that uses SpiderNode to replace V8 with SpiderMonkey.
