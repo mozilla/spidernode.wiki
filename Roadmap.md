@@ -2,7 +2,8 @@
 
 SpiderNode is [Node](https://github.com/nodejs/node/) running on top of
 [SpiderMonkey](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey).
-Its initial goal is to support [Positron](https://github.com/mozilla/positron).
+Its initial goal is to support [Positron](https://github.com/mozilla/positron)'s goal
+to run the [Tofino](https://github.com/mozilla/tofino) browser interaction experiment.
 
 # Milestones to Positron
 
@@ -19,14 +20,19 @@ V8 APIs to SpiderMonkey APIs in order to successfully run that program.
 Implement or stub all of the V8 methods that Node accesses in order to
 successfully link Node against SpiderShim.
 
-## M3: Pass Node Test Suite
+## M3: Run Tofino in Electron on SpiderNode
 
-Pass all or some relevant portion (TBD) of the Node test suite, such that
-we're confident that we've implemented the necessary functionality to run
-Node on SpiderMonkey.
+Run the Tofino app in a version of Electron that uses SpiderNode
+to replace V8 with SpiderMonkey.
 
-## M4: Support Mozilla Application
+This requires creating a custom build of Electron that uses SpiderNode
+and creating a branch of Tofino that uses that custom build of Electron.
 
-Make it possible to load Node in a Mozilla application, so Positron can
-load it and use it to load the Electron initialization modules (which then load
-an Electron app).
+## M4: Run Tofino in Positron
+
+Run the Tofino app in a version of Positron that uses SpiderNode
+to load the Electron initialization modules for the main process
+and provide the Node APIs to that process.
+
+This requires integrating SpiderNode into Positron and aligns with
+[Positron's M4 milestone](https://github.com/mozilla/positron/wiki/Roadmap#m4-run-tofino).
