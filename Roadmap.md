@@ -12,7 +12,7 @@ Run a simple "Hello, World!" program that exercises the V8 API on SpiderMonkey.
 This entails writing a simple program that evaluates a script using the V8 API and then implementing a shim called SpiderShim that translates just enough V8 APIs to SpiderMonkey APIs in order to successfully run that program.
 
 ## M2: Link Node
-**(IN PROGRESS)**
+**(DONE)**
 
 Implement or stub all of the V8 methods that Node references in order to successfully link Node against SpiderShim.
 
