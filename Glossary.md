@@ -1,5 +1,3 @@
-# Glossary
-
 On GitHub issues you'll sometimes come across abbreviations.
 
 We try to list some of them here which are related to the project.
