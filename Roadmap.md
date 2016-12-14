@@ -1,8 +1,8 @@
-# Initial Goal
+# Goal
 
-SpiderNode is [Node](https://github.com/nodejs/node/) running on top of [SpiderMonkey](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey). Its initial goal is to enable [Positron](https://github.com/mozilla/positron) to run the [Tofino](https://github.com/mozilla/tofino) browser interaction experiment.
+SpiderNode is [Node](https://github.com/nodejs/node/) running on top of [SpiderMonkey](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey). Its original goal was to enable [Positron](https://github.com/mozilla/positron) to run the [Tofino](https://github.com/mozilla/tofino) browser interaction experiment. Its current goal is to run Node tests correctly.
 
-# Milestones to Positron
+# Milestones
 
 ## M1: Hello, World!
 **(DONE)**
@@ -16,17 +16,7 @@ This entails writing a simple program that evaluates a script using the V8 API a
 
 Implement or stub all of the V8 methods that Node references in order to successfully link Node against SpiderShim.
 
-## M3: Run Tofino in Electron on SpiderNode **(NEEDS INVESTIGATION)**
+## M3: Pass Node Tests
+**(IN PROGRESS)**, [Issues](https://github.com/mozilla/spidernode/milestone/2)
 
-Run Tofino's main process in a version of Electron that uses SpiderNode to replace V8 with SpiderMonkey.
-
-This requires us to create a custom build of Electron that uses SpiderNode in place of regular Node and create a branch of Tofino that uses that custom build of Electron.
-
-This milestone needs further investigation, because it isn't clear that it's the best next step to get Tofino running in Positron. Trying it will reveal limitations in SpiderNode, and getting it to work might help get Tofino's main process working in Positron (while making Positron's process model more similar to Electron's). But there may be faster and more direct ways to reach that goal.
-
-## M4: Run Tofino in Positron
-
-Run Tofino in a version of Positron that uses SpiderNode to provide Node APIs to Electron and Tofino modules.
-
-This entrains integrating SpiderNode into Positron and aligns with
-[Positron's M4 milestone](https://github.com/mozilla/positron/wiki/Roadmap#m4-run-tofino).
+Pass the Node test suite in the test/ subdirectory of the repository, when run by the tools/test.py test runner, and when running individual tests directly by passing them to the `node` command.
